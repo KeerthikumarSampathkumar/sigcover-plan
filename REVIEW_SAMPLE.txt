@@ -1,0 +1,11 @@
+seed = sha256 of the B2 plan hash string; 10 of 46 labelled advisories
+GHSA-8776-qf3h-26r3
+GHSA-2c7x-4vwq-c58v
+GHSA-3c93-f73f-qc9h
+GHSA-jqvr-j2vg-gjrv
+GHSA-r353-4845-pr5p
+GHSA-wg47-6jq2-q2hh
+GHSA-m837-g268-mmv7
+GHSA-46r4-f8gj-xg56
+GHSA-754f-8gm6-c4r2
+GHSA-6gvq-jcmp-8959
