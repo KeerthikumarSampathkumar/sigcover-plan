@@ -1,0 +1,35 @@
+query,rank_in_results,candidate,date,label,reason,fix_link
+1,7,ALTCHA GHSA-6gvq-jcmp-8959 / CVE-2025-68113,2025-26,INCLUDE,HMAC did not unambiguously bind challenge parameters to the nonce; an expiry value could be spliced (ambiguous concatenation).,https://github.com/altcha-org/altcha-lib-ex/commit/09b2bad466ad0338a5b24245380950ea9918333e
+1,1,LevelBlue blog on HMAC-protected links,n/a,EXCLUDE-not-advisory,"Blog post, no fixed bug.",
+1,2,US patent 9178705,n/a,EXCLUDE-not-advisory,Patent.,
+1,3,CAPEC-461 hash extension,n/a,EXCLUDE-not-case,"Attack pattern, no fixed project bug.",
+1,4,IETF HTTP WG mailing-list thread (message signatures),2021,EXCLUDE-not-case,"Discussion, no fix commit; out of window.",
+1,8,Foxy.io product security page,n/a,EXCLUDE-not-advisory,Product documentation.,
+1,9,US patent 8452968,n/a,EXCLUDE-not-advisory,Patent.,
+1,10,IOTA Move docs on binding inputs to signature,n/a,EXCLUDE-not-advisory,"Documentation of a pitfall, no fixed bug.",
+2,3,aiosmtpd GHSA-pr2m-px7j-xg65,2024,EXCLUDE-other-class,"STARTTLS injection, not signature coverage.",
+2,5,simplesamlphp xml-security CVE-2023-49087,2023,EXCLUDE-verification-step-missing,Validation of SignedInfo step missing; not a coverage gap.,
+2,7,sigstore verify CVE-2026-48816 (CWE-345),2026,NEEDS-CHECK-not-counted,"Snippet does not show whether a field was uncovered; not counted, see note.",
+2,9,slsa-verifier GMS-2023-4064,2023-11,INCLUDE,"npm publish attestation: changing subject[0].name in the payload still returned PASSED, i.e. the field was not covered.",https://github.com/slsa-framework/slsa-verifier/commit/f6ae402f458b347d2c414f1d053fc1f8257888d0
+2,10,google-oauth-java-client GHSA-hw42-3568-wj87,2024,EXCLUDE-unclear,Snippet shows no coverage issue.,
+3,2,http4k HmacSha256.hash unkeyed,2026,EXCLUDE-other-class,Unkeyed hash named HMAC; naming and keying issue.,
+3,4,MIT 'Signing Ambiguous Messages' (signed cookies),2001,EXCLUDE-out-of-window,"Older than 2022; write-up, not a project fix.",https://pdos.csail.mit.edu/archive/cookies/ambiguous.html
+3,5,xml-crypto GMS-2020-561,2020,EXCLUDE-out-of-window,"Key confusion, 2020.",
+3,10,node-jws CVE-2025-65945,2025,EXCLUDE-other-class,"Improper HMAC verify (secret handling), not coverage.",
+4,2,better-auth GHSA-wmjr-v86c-m9jj,2026,EXCLUDE-verification-missing,Cookie signature not verified at all.,
+4,4,Apache Hive CookieSigner CVE-2024-23945,2024,EXCLUDE-other-class,Exposes the correct signature on mismatch.,
+4,7,Laravel cookie driver GHSA-2ffv-r4r9-r8xr,2020,EXCLUDE-out-of-window,"Original advisory 2020; key-related, not coverage.",
+4,10,jshttp cookie CVE-2024-47764,2024,EXCLUDE-other-class,"Cookie attribute injection, not signature coverage.",
+6,1,OneUptime GHSA-g5ph-f57v-mwjc,2026,EXCLUDE-verification-missing,Webhook signature never checked.,
+6,4,axonflow SDK advisories,2026,EXCLUDE-other-class,Signing key not exposed by SDK type.,
+7,1,IETF S/MIME header protection draft,2022,EXCLUDE-no-fix,Specification discussion that body-only signatures leave headers unprotected; no project fix commit.,
+8,2,GitHub Enterprise Server SAML XSW GHSA-5wm9-5344-qrrj,2024,EXCLUDE-no-public-fix,Closed source: no public fix commit.,
+8,3,moov-io/signedxml CVE-2023-34205 / GHSA-jqvr-j2vg-gjrv,2023-05,PROVISIONAL-INCLUDE,"Raw vs canonicalized XML differ so wrapping bypasses validation; fix is v1.1.0 / PR #25, but the page does not state which element is used. Counted provisionally.",https://github.com/moov-io/signedxml/pull/25
+8,6,xml-crypto CVE-2025-29775,2025,EXCLUDE-other-class,"DigestValue comment parsing trick in the verifier, not a coverage gap.",
+8,7,goxmldsig GHSA-q547-gmf8-8jr7,2020-09,EXCLUDE-out-of-window,Published 2020.,
+9,1,Fleet GHSA-63m5-974w-448v,2026,EXCLUDE-verification-missing,JWT signature not verified.,
+9,4,golang-jwt GHSA-29wx-vh33-7x7r,2024,EXCLUDE-other-class,Error ordering in validation.,
+9,5,jwcrypto GMS-2022-4401,2022,EXCLUDE-other-class,JWS/JWE token substitution.,
+9,6,python-jwt GHSA-5p8v-58qm-c7fp,2022-09,INCLUDE,Mixing compact and JSON forms made the verifier parse different claims than those signed.,https://github.com/davedoesdev/python-jwt/commit/6c5075469847b9e8b6e5336077d989d77a4d2bf1
+9,8,Cisco node-jose GHSA-jfxm-w8g2-4rcv,2018,EXCLUDE-out-of-window,Published 2018.,
+10,1,CWE-354 pages and TensorFlow shape validation,2021,EXCLUDE-other-class,Not signature coverage.,
